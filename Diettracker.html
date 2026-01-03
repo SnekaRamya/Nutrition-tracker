@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Diet.css">
+</head>
+<body>
+    <div class="diet">
+        <h1>🥗 Diet & Nutrition Tracker</h1>
+
+    <div class="nav">
+
+    
+    <a href="Home.html">Home</a> 
+    <a href="Registerpage.html">Register</a> 
+    <a href="Diettracker.html">Diet Tracker</a> 
+    <a href="About.html">About</a> 
+    <a href="Contact.html">Contact</a>
+   
+    </div>
+    <h2>🥗 Diet Tracker</h2>
+
+ 
+
+  <form id="dietForm" onsubmit="calculate(); return false;">
+       
+        <label>Select Food:</label><br>
+        <select id="food" required>
+            <option value="">-- Select Food --</option>
+            <option value="Rice,130,28,2.7,0.3,0.4">Rice (100g)</option>
+            <option value="Apple,52,14,0.3,0.2,2.4">Apple (100g)</option>
+            <option value="Banana,89,23,1.1,0.3,2.6">Banana (100g)</option>
+            <option value="Egg,155,1.1,13,11,0">Egg (100g)</option>
+            <option value="Chicken,239,0,27,14,0">Chicken Breast (100g)</option>
+            <option value="Milk,42,5,3.4,1,0">Milk (100ml)</option>
+            <option value="Bread,265,49,9,3.2,2.4">Bread (100g)</option>
+            <option value="Oats,389,66,17,7,11">Oats (100g)</option>
+            <option value="Cheese,402,1.3,25,33,0">Cheese (100g)</option>
+            <option value="Yogurt,59,3.6,10,0.4,0">Yogurt (100g)</option>
+            <option value="Almonds,579,22,21,50,12">Almonds (100g)</option>
+            <option value="Spinach,23,3.6,2.9,0.4,2.2">Spinach (100g)</option>
+            <option value="Carrot,41,10,0.9,0.2,2.8">Carrot (100g)</option>
+        </select>
+
+        <br><br>
+
+       
+        <label>Quantity (grams/ml):</label><br>
+        <input type="number" id="qty" placeholder="Enter quantity" required>
+
+        <br><br>
+
+        <button type="submit">Calculate</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <br>
+    <div id="result"></div>
+    <script src="diet.js"></script>
+    
+    </body>
+    </html>
